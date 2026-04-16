@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <View
+        android:id="@+id/teladefundo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/ligth_blue"
+        />
+
+    <View
+        android:id="@+id/cardLogin"
+        android:layout_width="300dp"
+        android:layout_height="450dp"
+        android:background="@color/white"
+        android:layout_centerInParent="true"
+        />
+
+    <TextView
+        android:id="@+id/text01"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar-se"
+        android:textSize="30dp"
+        android:textColor="@color/black"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="200dp"
+        android:textStyle="bold"
+        />
+
+    <EditText
+        android:id="@+id/placeName"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:hint="Nome"
+        android:layout_below="@+id/text01"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        />
+
+    <EditText
+        android:id="@+id/placeSenha"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:hint="Senha"
+        android:layout_below="@+id/placeName"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        />
+
+    <Button
+        android:id="@+id/buttonEntrar"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:hint="Entrar"
+        android:backgroundTint="@color/ligth_blue"
+        android:textColorHint="@color/white"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:layout_below="@+id/placeSenha"
+        />
+
+
+
+</RelativeLayout>
